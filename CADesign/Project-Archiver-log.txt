@@ -1,0 +1,335 @@
+
+============================================================
+Project Archiver export started 2026-12-11 12:00:41
+Hub: 0507
+Project: Social Robot
+Folder: whole project
+Output folder: C:/Users/nickp/Desktop\0507\Social Robot\
+Design export types: STEP, F3D
+Drawing export types: PDF
+Export electronics documents: yes
+File name option: Document name
+Preserve folder structure: yes
+Existing files: Skip existing files
+Skip designs used by other designs: no
+Include hidden bodies and components: no
+Export all versions: no
+============================================================
+Exported: Additional Items/Power Supply Cover -> Power Supply Cover.f3d, Power Supply Cover.step
+Not exported as F3D: Arms/Arm (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Arms/Arm -> Arm.step
+Not exported as F3D: Arms/Arm Drive Block (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Arms/Arm Drive Block -> Arm Drive Block.step
+Exported: Arms/Elbow 1 New -> Elbow 1 New.f3d, Elbow 1 New.step
+Exported: Arms/Elbow Cover -> Elbow Cover.f3d, Elbow Cover.step
+Not exported as F3D: Arms/Lower Arm (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Arms/Lower Arm -> Lower Arm.step
+Not exported as F3D: Arms/Lower Arm (references other designs; use File > Export in Fusion to save an F3Z)
+Skipped: Arms/Lower Arm (already exported)
+Not exported as F3D: Arms/Lower Arm New (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Arms/Lower Arm New -> Lower Arm New.step
+Skipped: Lower Arm New.step (already exists)
+Exported: Arms/Lower Arm New -> Lower Arm New.f3d
+Not exported as F3D: Arms/Outer Elbow (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Arms/Outer Elbow -> Outer Elbow.step
+Not exported as F3D: Arms/Outer Elbow 1 (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Arms/Outer Elbow 1 -> Outer Elbow 1.step
+Not exported as F3D: Arms/Outer Elbow 1 (references other designs; use File > Export in Fusion to save an F3Z)
+Skipped: Arms/Outer Elbow 1 (already exported)
+Not exported as F3D: Arms/Outer Elbow 2 (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Arms/Outer Elbow 2 -> Outer Elbow 2.step
+Not exported as F3D: Arms/Outer Elbow 3 (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Arms/Outer Elbow 3 -> Outer Elbow 3.step
+Exported: Arms/Shoulder -> Shoulder.f3d, Shoulder.step
+Skipped: Arms/Shoulder (already exported)
+Not exported as F3D: Arms/Shoulder (references other designs; use File > Export in Fusion to save an F3Z)
+Skipped: Arms/Shoulder (already exported)
+Not exported as F3D: Arms/Shoulder Servo Axis (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Arms/Shoulder Servo Axis -> Shoulder Servo Axis.step
+Exported: Arms/Shoulder Servo Bracket -> Shoulder Servo Bracket.f3d, Shoulder Servo Bracket.step
+Not exported as F3D: Arms/Upper Arm (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Arms/Upper Arm -> Upper Arm.step
+Not exported as F3D: Arms/Upper Arm (references other designs; use File > Export in Fusion to save an F3Z)
+Skipped: Arms/Upper Arm (already exported)
+Exported: Arms/Upper Arm Casing -> Upper Arm Casing.f3d, Upper Arm Casing.step
+Exported: Arms/XC-330 -> XC-330.f3d, XC-330.step
+Not exported as F3D: Head/Head/Ear (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head/Ear -> Ear.step
+Not exported as F3D: Head/Head/Ear Assembly (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head/Ear Assembly -> Ear Assembly.step
+Not exported as F3D: Head/Head/Ear Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head/Ear Plate -> Ear Plate.step
+Not exported as F3D: Head/Head/Ear Plate Pt2 (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head/Ear Plate Pt2 -> Ear Plate Pt2.step
+Not exported as F3D: Head/Head/Front Panel (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head/Front Panel -> Front Panel.step
+Not exported as F3D: Head/Head/Front Panel Cover (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head/Front Panel Cover -> Front Panel Cover.step
+Not exported as F3D: Head/Head/Rear Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head/Rear Plate -> Rear Plate.step
+Not exported as F3D: Head/Head/Side Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head/Side Plate -> Side Plate.step
+Not exported as F3D: Head/Head/Top Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head/Top Plate -> Top Plate.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/Control_Mount (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/Control_Mount -> Control_Mount.step
+Exported: Head/Lance Morrison/Converted Head/Disc servo horn -> Disc servo horn.f3d, Disc servo horn.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/Ear Assembly (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/Ear Assembly -> Ear Assembly.step
+Exported: Head/Lance Morrison/Converted Head/Ear Servo Mount -> Ear Servo Mount.f3d, Ear Servo Mount.step
+Exported: Head/Lance Morrison/Converted Head/External Shell -> External Shell.f3d, External Shell.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/External Shell Copy (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/External Shell Copy -> External Shell Copy.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/Front Panel (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/Front Panel -> Front Panel.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/Front Panel Assembly (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/Front Panel Assembly -> Front Panel Assembly.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/Head Assembly Jack (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/Head Assembly Jack -> Head Assembly Jack.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/Head Assembly Nick (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/Head Assembly Nick -> Head Assembly Nick.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/Head Design (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/Head Design -> Head Design.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/Neck Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/Neck Plate -> Neck Plate.step
+Exported: Head/Lance Morrison/Converted Head/New Ear -> New Ear.f3d, New Ear.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/New Ear Copy (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/New Ear Copy -> New Ear Copy.step
+Not exported as F3D: Head/Lance Morrison/Converted Head/Side Panel (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Lance Morrison/Converted Head/Side Panel -> Side Panel.step
+Exported: Head/Lance Morrison/Seperate Parts/EarLeft -> EarLeft.f3d, EarLeft.step
+Exported: Head/Lance Morrison/Seperate Parts/EarRight -> EarRight.f3d, EarRight.step
+Exported: Head/Lance Morrison/Seperate Parts/FaceAndChinStructure -> FaceAndChinStructure.f3d, FaceAndChinStructure.step
+Exported: Head/Lance Morrison/Seperate Parts/FaceCameraLeft -> FaceCameraLeft.f3d, FaceCameraLeft.step
+Exported: Head/Lance Morrison/Seperate Parts/FaceCameraRight -> FaceCameraRight.f3d, FaceCameraRight.step
+Exported: Head/Lance Morrison/Seperate Parts/FaceScreen -> FaceScreen.f3d, FaceScreen.step
+Exported: Head/Lance Morrison/Seperate Parts/FaceSupport -> FaceSupport.f3d, FaceSupport.step
+Exported: Head/Lance Morrison/Seperate Parts/HeadBackwardPanelLeft -> HeadBackwardPanelLeft.f3d, HeadBackwardPanelLeft.step
+Exported: Head/Lance Morrison/Seperate Parts/HeadBackwardPanelRight -> HeadBackwardPanelRight.f3d, HeadBackwardPanelRight.step
+Exported: Head/Lance Morrison/Seperate Parts/HeadForwardPanelLeft -> HeadForwardPanelLeft.f3d, HeadForwardPanelLeft.step
+Exported: Head/Lance Morrison/Seperate Parts/HeadForwardPanelRight -> HeadForwardPanelRight.f3d, HeadForwardPanelRight.step
+Exported: Head/Lance Morrison/Seperate Parts/HeadMiddlePattern -> HeadMiddlePattern.f3d, HeadMiddlePattern.step
+Exported: Head/Lance Morrison/Seperate Parts/HeadSideDiscLeft -> HeadSideDiscLeft.f3d, HeadSideDiscLeft.step
+Exported: Head/Lance Morrison/Seperate Parts/HeadSideDiscRight -> HeadSideDiscRight.f3d, HeadSideDiscRight.step
+Exported: Head/Lance Morrison/Seperate Parts/HeadSideSupportLeft -> HeadSideSupportLeft.f3d, HeadSideSupportLeft.step
+Exported: Head/Lance Morrison/Seperate Parts/HeadSideSupportRight -> HeadSideSupportRight.f3d, HeadSideSupportRight.step
+Exported: Head/Lance Morrison/Seperate Parts/NeckBottomConnetion -> NeckBottomConnetion.f3d, NeckBottomConnetion.step
+Exported: Head/Lance Morrison/Seperate Parts/NeckInner -> NeckInner.f3d, NeckInner.step
+Exported: Head/Lance Morrison/Seperate Parts/NeckRing -> NeckRing.f3d, NeckRing.step
+Exported: Head/Lance Morrison/Seperate Parts/NeckRing2 -> NeckRing2.f3d, NeckRing2.step
+Exported: Head/Lance Morrison/MSDRobotHead_CombinedParts_STL.fbx -> MSDRobotHead_CombinedParts_STL.fbx.f3d, MSDRobotHead_CombinedParts_STL.fbx.step
+Exported: Head/Lance Morrison/MSDRobotHead_SeperateParts_STL -> MSDRobotHead_SeperateParts_STL.f3d, MSDRobotHead_SeperateParts_STL.step
+Not exported as F3D: Head/Neck/Bearing Retention Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Neck/Bearing Retention Plate -> Bearing Retention Plate.step
+Not exported as F3D: Head/Neck/Head_Mount (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Neck/Head_Mount -> Head_Mount.step
+Not exported as F3D: Head/Neck/Inner bearing piece (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Neck/Inner bearing piece -> Inner bearing piece.step
+Not exported as F3D: Head/Neck/Neck-Head Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Neck/Neck-Head Plate -> Neck-Head Plate.step
+Not exported as F3D: Head/Neck/Neck_Base (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Neck/Neck_Base -> Neck_Base.step
+Not exported as F3D: Head/Neck/Neck Assembly (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Neck/Neck Assembly -> Neck Assembly.step
+Not exported as F3D: Head/Neck/Rotation point plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Neck/Rotation point plate -> Rotation point plate.step
+Not exported as F3D: Head/Neck/Servo_Mount (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Neck/Servo_Mount -> Servo_Mount.step
+Not exported as F3D: Head/Neck/Upper_neck_plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Neck/Upper_neck_plate -> Upper_neck_plate.step
+Not exported as F3D: Head/Neck/Upper Servo Mount (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Neck/Upper Servo Mount -> Upper Servo Mount.step
+Exported: Head/Board_2 -> Board_2.f3d, Board_2.step
+Not exported as F3D: Head/Head and Neck assembly (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head and Neck assembly -> Head and Neck assembly.step
+Exported: Head/Head and Neck assembly Drawing -> Head and Neck assembly Drawing.pdf
+Not exported as F3D: Head/Head Assembly (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Head/Head Assembly -> Head Assembly.step
+Exported: New Arms/Alignment Spacer -> Alignment Spacer.f3d, Alignment Spacer.step
+Not exported as F3D: New Arms/Arm-Jack (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: New Arms/Arm-Jack -> Arm-Jack.step
+Exported: New Arms/Lower Arm -> Lower Arm.f3d, Lower Arm.step
+Not exported as F3D: New Arms/New Arm (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: New Arms/New Arm -> New Arm.step
+Not exported as F3D: New Arms/New Arm_Arm Drive Block (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: New Arms/New Arm_Arm Drive Block -> New Arm_Arm Drive Block.step
+Not exported as F3D: New Arms/New Arm_Shoulder (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: New Arms/New Arm_Shoulder -> New Arm_Shoulder.step
+Not exported as F3D: New Arms/New Arm_Shoulder Servo Axis (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: New Arms/New Arm_Shoulder Servo Axis -> New Arm_Shoulder Servo Axis.step
+Exported: New Arms/New Arm_Shoulder Servo Bracket -> New Arm_Shoulder Servo Bracket.f3d, New Arm_Shoulder Servo Bracket.step
+Not exported as F3D: New Arms/New Arm Casing Test (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: New Arms/New Arm Casing Test -> New Arm Casing Test.step
+Not exported as F3D: New Arms/Updated_Bracket (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: New Arms/Updated_Bracket -> Updated_Bracket.step
+Exported: New Arms/Upper Arm -> Upper Arm.f3d, Upper Arm.step
+Exported: New Arms/Upper Arm Casing -> Upper Arm Casing.f3d, Upper Arm Casing.step
+Not exported as F3D: Purchased Components/Bearings/25x37x7 Bearing (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Purchased Components/Bearings/25x37x7 Bearing -> 25x37x7 Bearing.step
+Not exported as F3D: Purchased Components/Bearings/45x58x7 Bearing (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Purchased Components/Bearings/45x58x7 Bearing -> 45x58x7 Bearing.step
+Exported: Purchased Components/Bearings/2705T155_Moisture-Resistant Dry-Running Flanged Sleeve Bearing -> 2705T155_Moisture-Resistant Dry-Running Flanged Sleeve Bearing.f3d, 2705T155_Moisture-Resistant Dry-Running Flanged Sleeve Bearing.step
+Exported: Purchased Components/Bearings/2705T173_Moisture-Resistant Dry-Running Flanged Sleeve Bearing -> 2705T173_Moisture-Resistant Dry-Running Flanged Sleeve Bearing.f3d, 2705T173_Moisture-Resistant Dry-Running Flanged Sleeve Bearing.step
+Exported: Purchased Components/Bearings/2705T174_Moisture-Resistant Dry-Running Flanged Sleeve Bearing -> 2705T174_Moisture-Resistant Dry-Running Flanged Sleeve Bearing.f3d, 2705T174_Moisture-Resistant Dry-Running Flanged Sleeve Bearing.step
+Exported: Purchased Components/Displays/64x64 RGB Matrix Bevel -> 64x64 RGB Matrix Bevel.f3d, 64x64 RGB Matrix Bevel.step
+Exported: Purchased Components/Displays/Tablet Low Poly -> Tablet Low Poly.f3d, Tablet Low Poly.step
+Exported: Purchased Components/Electronics/Power Supply Low Poly -> Power Supply Low Poly.f3d, Power Supply Low Poly.step
+Exported: Purchased Components/Electronics/Battery Low Poly -> Battery Low Poly.f3d, Battery Low Poly.step
+Exported: Purchased Components/Electronics/AGX Low Poly -> AGX Low Poly.f3d, AGX Low Poly.step
+Exported: Purchased Components/Electronics/VISATON FR 58 170905 -> VISATON FR 58 170905.f3d, VISATON FR 58 170905.step
+Exported: Purchased Components/Electronics/D3CMC68N-Customer-Model -> D3CMC68N-Customer-Model.f3d, D3CMC68N-Customer-Model.step
+Exported: Purchased Components/Electronics/respeaker_mic_array_xvf3800_1_with-xiao-0820 -> respeaker_mic_array_xvf3800_1_with-xiao-0820.f3d, respeaker_mic_array_xvf3800_1_with-xiao-0820.step
+Exported: Purchased Components/Electronics/1752 MAX9744 -> 1752 MAX9744.f3d, 1752 MAX9744.step
+Exported: Purchased Components/Electronics/NF-A6x25_Public-CAD -> NF-A6x25_Public-CAD.f3d, NF-A6x25_Public-CAD.step
+Exported: Purchased Components/Electronics/Router Low Poly -> Router Low Poly.f3d, Router Low Poly.step
+Exported: Purchased Components/Electronics/00_top_lvl_p3737_01142022 -> 00_top_lvl_p3737_01142022.f3d, 00_top_lvl_p3737_01142022.step
+Exported: Purchased Components/Misc/170 mm 8020 alumininum -> 170 mm 8020 alumininum.f3d, 170 mm 8020 alumininum.step
+Exported: Purchased Components/Misc/268.25 mm 8020 alumininum -> 268.25 mm 8020 alumininum.f3d, 268.25 mm 8020 alumininum.step
+Exported: Purchased Components/Motors/2XC-430 -> 2XC-430.f3d, 2XC-430.step
+Exported: Purchased Components/Motors/SG90 - Micro Servo 9g - Tower Pro -> SG90 - Micro Servo 9g - Tower Pro.f3d, SG90 - Micro Servo 9g - Tower Pro.step
+Exported: Purchased Components/Motors/XC-430 -> XC-430.f3d, XC-430.step
+Skipped: Purchased Components/Motors/XC-430 (already exported)
+Exported: Purchased Components/Motors/XM335 -> XM335.f3d, XM335.step
+Exported: Purchased Components/Screws/91292A022_18-8 Stainless Steel Socket Head Screw -> 91292A022_18-8 Stainless Steel Socket Head Screw.f3d, 91292A022_18-8 Stainless Steel Socket Head Screw.step
+Exported: Purchased Components/Screws/91292A032_18-8 Stainless Steel Socket Head Screw -> 91292A032_18-8 Stainless Steel Socket Head Screw.f3d, 91292A032_18-8 Stainless Steel Socket Head Screw.step
+Exported: Purchased Components/Screws/91292A033_18-8 Stainless Steel Socket Head Screw -> 91292A033_18-8 Stainless Steel Socket Head Screw.f3d, 91292A033_18-8 Stainless Steel Socket Head Screw.step
+Exported: Purchased Components/Screws/91292A832_18-8 Stainless Steel Socket Head Screw -> 91292A832_18-8 Stainless Steel Socket Head Screw.f3d, 91292A832_18-8 Stainless Steel Socket Head Screw.step
+Exported: Purchased Components/Screws/91292A833_18-8 Stainless Steel Socket Head Screw -> 91292A833_18-8 Stainless Steel Socket Head Screw.f3d, 91292A833_18-8 Stainless Steel Socket Head Screw.step
+Exported: Purchased Components/Screws/91292A834_18-8 Stainless Steel Socket Head Screw -> 91292A834_18-8 Stainless Steel Socket Head Screw.f3d, 91292A834_18-8 Stainless Steel Socket Head Screw.step
+Exported: Purchased Components/Screws/92010A004_Passivated 18-8 Stainless Steel Phillips Flat Head Screw -> 92010A004_Passivated 18-8 Stainless Steel Phillips Flat Head Screw.f3d, 92010A004_Passivated 18-8 Stainless Steel Phillips Flat Head Screw.step
+Exported: Purchased Components/Screws/92010A005_Passivated 18-8 Stainless Steel Phillips Flat Head Screw -> 92010A005_Passivated 18-8 Stainless Steel Phillips Flat Head Screw.f3d, 92010A005_Passivated 18-8 Stainless Steel Phillips Flat Head Screw.step
+Exported: Purchased Components/Screws/92010A786_Passivated 18-8 Stainless Steel Phillips Flat Head Screw -> 92010A786_Passivated 18-8 Stainless Steel Phillips Flat Head Screw.f3d, 92010A786_Passivated 18-8 Stainless Steel Phillips Flat Head Screw.step
+Exported: Purchased Components/Screws/92125A138_18-8 Stainless Steel Hex-Drive Flat Head Screw -> 92125A138_18-8 Stainless Steel Hex-Drive Flat Head Screw.f3d, 92125A138_18-8 Stainless Steel Hex-Drive Flat Head Screw.step
+Exported: Purchased Components/Screws/92125A141_18-8 Stainless Steel Hex-Drive Flat Head Screw -> 92125A141_18-8 Stainless Steel Hex-Drive Flat Head Screw.f3d, 92125A141_18-8 Stainless Steel Hex-Drive Flat Head Screw.step
+Exported: Purchased Components/Screws/93033A107_18-8 Stainless Steel Flange Nut -> 93033A107_18-8 Stainless Steel Flange Nut.f3d, 93033A107_18-8 Stainless Steel Flange Nut.step
+Exported: Purchased Components/Screws/93395A176_316 Stainless Steel Hex-Drive Flat Head Screw -> 93395A176_316 Stainless Steel Hex-Drive Flat Head Screw.f3d, 93395A176_316 Stainless Steel Hex-Drive Flat Head Screw.step
+Not exported as F3D: Settings and Additional Info/Master Parameters FIle !!!DO NOT DELETE!!! (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Settings and Additional Info/Master Parameters FIle !!!DO NOT DELETE!!! -> Master Parameters FIle !!!DO NOT DELETE!!!.step
+Exported: Torso/Additional Stuff/Batt Connector mount -> Batt Connector mount.f3d, Batt Connector mount.step
+Exported: Torso/Additional Stuff/XT90E-M -> XT90E-M.f3d, XT90E-M.step
+Exported: Torso/Brainstorming/Chest Sizing tool -> Chest Sizing tool.f3d, Chest Sizing tool.step
+Not exported as F3D: Torso/Brainstorming/Test_Assembly (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Brainstorming/Test_Assembly -> Test_Assembly.step
+Not exported as F3D: Torso/Brainstorming/Test_Assembly_Jack (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Brainstorming/Test_Assembly_Jack -> Test_Assembly_Jack.step
+Exported: Torso/Brainstorming/Torso Front Panel -> Torso Front Panel.f3d, Torso Front Panel.step
+Exported: Torso/Brainstorming/Torso Idea 1 -> Torso Idea 1.f3d, Torso Idea 1.step
+Exported: Torso/Brainstorming/Torso Idea 2 -> Torso Idea 2.f3d, Torso Idea 2.step
+Exported: Torso/Brainstorming/Torso Idea 3 -> Torso Idea 3.f3d, Torso Idea 3.step
+Exported: Torso/Brainstorming/Torso Lower Section Template -> Torso Lower Section Template.f3d, Torso Lower Section Template.step
+Not exported as F3D: Torso/Legacy/Rear Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Legacy/Rear Plate -> Rear Plate.step
+Not exported as F3D: Torso/AGX mount (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/AGX mount -> AGX mount.step
+Not exported as F3D: Torso/Arm Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Arm Plate -> Arm Plate.step
+Exported: Torso/Board_1 -> Board_1.f3d, Board_1.step
+Not exported as F3D: Torso/Board 1 mounting bracket (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Board 1 mounting bracket -> Board 1 mounting bracket.step
+Not exported as F3D: Torso/Front Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Front Plate -> Front Plate.step
+Not exported as F3D: Torso/Rear Plate (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Rear Plate -> Rear Plate.step
+Not exported as F3D: Torso/Router_Bracket (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Router_Bracket -> Router_Bracket.step
+Not exported as F3D: Torso/Shoulder Plate Bracket (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Shoulder Plate Bracket -> Shoulder Plate Bracket.step
+Not exported as F3D: Torso/Shoulder Right Half (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Shoulder Right Half -> Shoulder Right Half.step
+Not exported as F3D: Torso/Shoulder Right Half (references other designs; use File > Export in Fusion to save an F3Z)
+Skipped: Torso/Shoulder Right Half (already exported)
+Not exported as F3D: Torso/Shoulders (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Shoulders -> Shoulders.step
+Exported: Torso/Speaker Plate -> Speaker Plate.f3d, Speaker Plate.step
+Exported: Torso/Tablet Mount -> Tablet Mount.f3d, Tablet Mount.step
+Not exported as F3D: Torso/Test_Assembly_Nick (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Test_Assembly_Nick -> Test_Assembly_Nick.step
+Not exported as F3D: Torso/Torso Base (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Torso Base -> Torso Base.step
+Not exported as F3D: Torso/Torso Front Panel (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Torso Front Panel -> Torso Front Panel.step
+Not exported as F3D: Torso/Torso Rear Panel (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Torso Rear Panel -> Torso Rear Panel.step
+Not exported as F3D: Torso/Torso Side Section (references other designs; use File > Export in Fusion to save an F3Z)
+Exported: Torso/Torso Side Section -> Torso Side Section.step
+------------------------------------------------------------
+Project Archiver export finished 2026-12-11 12:16:17
+Exported 239 files to C:/Users/nickp/Desktop\0507\Social Robot\
+Skipped 10 files that already existed in the output folder.
+These designs reference other designs, so they weren't exported as F3D:
+Arms/Arm
+Arms/Arm Drive Block
+Arms/Lower Arm
+Arms/Lower Arm
+Arms/Lower Arm New
+Arms/Outer Elbow
+Arms/Outer Elbow 1
+Arms/Outer Elbow 1
+Arms/Outer Elbow 2
+Arms/Outer Elbow 3
+Arms/Shoulder
+Arms/Shoulder Servo Axis
+Arms/Upper Arm
+Arms/Upper Arm
+Head/Head/Ear
+Head/Head/Ear Assembly
+Head/Head/Ear Plate
+Head/Head/Ear Plate Pt2
+Head/Head/Front Panel
+Head/Head/Front Panel Cover
+Head/Head/Rear Plate
+Head/Head/Side Plate
+Head/Head/Top Plate
+Head/Lance Morrison/Converted Head/Control_Mount
+Head/Lance Morrison/Converted Head/Ear Assembly
+Head/Lance Morrison/Converted Head/External Shell Copy
+Head/Lance Morrison/Converted Head/Front Panel
+Head/Lance Morrison/Converted Head/Front Panel Assembly
+Head/Lance Morrison/Converted Head/Head Assembly Jack
+Head/Lance Morrison/Converted Head/Head Assembly Nick
+Head/Lance Morrison/Converted Head/Head Design
+Head/Lance Morrison/Converted Head/Neck Plate
+Head/Lance Morrison/Converted Head/New Ear Copy
+Head/Lance Morrison/Converted Head/Side Panel
+Head/Neck/Bearing Retention Plate
+Head/Neck/Head_Mount
+Head/Neck/Inner bearing piece
+Head/Neck/Neck-Head Plate
+Head/Neck/Neck_Base
+Head/Neck/Neck Assembly
+Head/Neck/Rotation point plate
+Head/Neck/Servo_Mount
+Head/Neck/Upper_neck_plate
+Head/Neck/Upper Servo Mount
+Head/Head and Neck assembly
+Head/Head Assembly
+New Arms/Arm-Jack
+New Arms/New Arm
+New Arms/New Arm_Arm Drive Block
+New Arms/New Arm_Shoulder
+New Arms/New Arm_Shoulder Servo Axis
+New Arms/New Arm Casing Test
+New Arms/Updated_Bracket
+Purchased Components/Bearings/25x37x7 Bearing
+Purchased Components/Bearings/45x58x7 Bearing
+Settings and Additional Info/Master Parameters FIle !!!DO NOT DELETE!!!
+Torso/Brainstorming/Test_Assembly
+Torso/Brainstorming/Test_Assembly_Jack
+Torso/Legacy/Rear Plate
+Torso/AGX mount
+Torso/Arm Plate
+Torso/Board 1 mounting bracket
+Torso/Front Plate
+Torso/Rear Plate
+Torso/Router_Bracket
+Torso/Shoulder Plate Bracket
+Torso/Shoulder Right Half
+Torso/Shoulder Right Half
+Torso/Shoulders
+Torso/Test_Assembly_Nick
+Torso/Torso Base
+Torso/Torso Front Panel
+Torso/Torso Rear Panel
+Torso/Torso Side Section
+
+An F3D of a design like this only links to the referenced designs and can't be opened on its own. The other export types were still exported, and each referenced design gets its own F3D. To keep a design with everything it references, open it and use File > Export to save an F3Z.
