@@ -1,0 +1,7 @@
+../Core/Src/display.c:24:5:Display_Init	8	static,ignoring_inline_asm
+../Core/Src/display.c:40:6:Display_Clear	0	static
+../Core/Src/display.c:45:6:Display_SetPixel	8	static
+../Core/Src/display.c:62:6:Display_Update	40	static,ignoring_inline_asm
+../Core/Src/display.c:98:6:Display_RefreshPulse	24	static,ignoring_inline_asm
+../Core/Src/display.c:135:6:Display_StartRefresh	0	static
+../Core/Src/display.c:146:6:Display_Shutdown	8	static

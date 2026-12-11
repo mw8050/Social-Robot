@@ -1,0 +1,3 @@
+../Core/Src/face_app.c:31:13:RenderFace	4
+../Core/Src/face_app.c:62:6:FaceApp_SetMode	3
+../Core/Src/face_app.c:95:6:FaceApp_Update	11

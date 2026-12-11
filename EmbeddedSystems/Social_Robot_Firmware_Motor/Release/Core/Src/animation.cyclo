@@ -1,0 +1,5 @@
+../Core/Src/animation.c:5:6:AnimationPlayer_Init	2
+../Core/Src/animation.c:18:6:AnimationPlayer_Play	7
+../Core/Src/animation.c:36:5:AnimationPlayer_Update	7
+../Core/Src/animation.c:77:6:AnimationPlayer_GetValue	5
+../Core/Src/animation.c:100:6:AnimationPlayer_IsPlaying	2

@@ -1,0 +1,4 @@
+../Core/Src/motor_uart.c:26:10:motor_uart_get_baud	16	static
+../Core/Src/motor_uart.c:33:6:motor_uart_set_baud	16	static
+../Core/Src/motor_uart.c:43:13:motor_uart_open	112	static
+../Core/Src/motor_uart.c:94:6:motor_uart_exchange	48	static

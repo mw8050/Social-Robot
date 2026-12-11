@@ -1,0 +1,6 @@
+../Core/Src/ears.c:21:6:ears_init	1
+../Core/Src/ears.c:31:6:ears_set_interested	4
+../Core/Src/ears.c:45:14:ears_get_positions	1
+../Core/Src/ears.c:49:6:ears_begin_calibration	2
+../Core/Src/ears.c:57:6:ears_preview	1
+../Core/Src/ears.c:61:6:ears_finish_calibration	3

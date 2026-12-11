@@ -1,0 +1,9 @@
+../Core/Src/motor_task.c:33:13:say	1
+../Core/Src/motor_task.c:58:13:number	7
+../Core/Src/motor_task.c:73:13:read_bytes	4
+../Core/Src/motor_task.c:123:13:command	62
+../Core/Src/motor_task.c:250:13:motor_task	17
+../Core/Src/motor_task.c:43:6:motor_terminal_receive	2
+../Core/Src/motor_task.c:47:10:motor_terminal_space	2
+../Core/Src/motor_task.c:51:6:motor_terminal_flush	5
+../Core/Src/motor_task.c:273:6:motor_task_init	5

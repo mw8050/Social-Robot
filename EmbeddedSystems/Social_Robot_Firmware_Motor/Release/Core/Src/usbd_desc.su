@@ -1,0 +1,8 @@
+../Core/Src/usbd_desc.c:219:11:USBD_CDC_DeviceDescriptor	0	static
+../Core/Src/usbd_desc.c:232:11:USBD_CDC_LangIDStrDescriptor	0	static
+../Core/Src/usbd_desc.c:360:13:IntToUnicode	16	static
+../Core/Src/usbd_desc.c:277:11:USBD_CDC_SerialStrDescriptor	8	static
+../Core/Src/usbd_desc.c:264:11:USBD_CDC_ManufacturerStrDescriptor	8	static
+../Core/Src/usbd_desc.c:245:11:USBD_CDC_ProductStrDescriptor	8	static
+../Core/Src/usbd_desc.c:299:11:USBD_CDC_ConfigStrDescriptor	8	static
+../Core/Src/usbd_desc.c:318:11:USBD_CDC_InterfaceStrDescriptor	8	static

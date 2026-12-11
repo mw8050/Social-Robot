@@ -1,0 +1,9 @@
+../Core/Src/matrix.c:29:17:bsrr_value	1
+../Core/Src/matrix.c:34:13:build_output_tables	3
+../Core/Src/matrix.c:58:20:edge_delay	1
+../Core/Src/matrix.c:71:13:wait_us	2
+../Core/Src/matrix.c:78:20:write_rgb	1
+../Core/Src/matrix.c:84:6:Matrix_Init	1
+../Core/Src/matrix.c:94:6:Matrix_Blank	1
+../Core/Src/matrix.c:99:13:Matrix_PreparePulse	6
+../Core/Src/matrix.c:146:6:Matrix_EnableOutput	1

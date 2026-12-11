@@ -1,0 +1,10 @@
+../Core/Src/face.c:23:13:DrawFacePixel	24	static
+../Core/Src/face.c:30:13:DrawEye	32	static
+../Core/Src/face.c:45:6:DrawEyebrow	40	static
+../Core/Src/face.c:79:6:Face_DrawEyes	16	static
+../Core/Src/face.c:86:6:Face_DrawMouth	80	static
+../Core/Src/face.c:140:6:Face_DrawState	16	static
+../Core/Src/face.c:153:6:Face_DrawExpressionWithEyeHeight	24	static
+../Core/Src/face.c:167:6:Face_DrawExpression	16	static
+../Core/Src/face.c:172:6:Face_DrawNeutral	8	static
+../Core/Src/face.c:177:6:Face_DrawHappy	8	static

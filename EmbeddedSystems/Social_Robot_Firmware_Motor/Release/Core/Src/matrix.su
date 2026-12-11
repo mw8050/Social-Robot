@@ -1,0 +1,4 @@
+../Core/Src/matrix.c:84:6:Matrix_Init	16	static
+../Core/Src/matrix.c:94:6:Matrix_Blank	0	static
+../Core/Src/matrix.c:99:13:Matrix_PreparePulse	36	static,ignoring_inline_asm
+../Core/Src/matrix.c:146:6:Matrix_EnableOutput	0	static

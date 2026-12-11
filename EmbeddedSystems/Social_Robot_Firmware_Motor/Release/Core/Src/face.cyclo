@@ -1,0 +1,11 @@
+../Core/Src/face.c:23:13:DrawFacePixel	1
+../Core/Src/face.c:30:13:DrawEye	3
+../Core/Src/face.c:45:6:DrawEyebrow	4
+../Core/Src/face.c:79:6:Face_DrawEyes	1
+../Core/Src/face.c:86:6:Face_DrawMouth	9
+../Core/Src/face.c:140:6:Face_DrawState.part.0	1
+../Core/Src/face.c:140:6:Face_DrawState	2
+../Core/Src/face.c:153:6:Face_DrawExpressionWithEyeHeight	1
+../Core/Src/face.c:167:6:Face_DrawExpression	1
+../Core/Src/face.c:172:6:Face_DrawNeutral	1
+../Core/Src/face.c:177:6:Face_DrawHappy	1
