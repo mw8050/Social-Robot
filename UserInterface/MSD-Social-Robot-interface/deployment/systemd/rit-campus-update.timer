@@ -1,0 +1,11 @@
+[Unit]
+Description=Check campus-data refresh deadlines hourly
+
+[Timer]
+OnStartupSec=3min
+OnCalendar=hourly
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target

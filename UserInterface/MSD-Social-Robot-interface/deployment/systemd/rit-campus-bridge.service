@@ -1,0 +1,15 @@
+[Unit]
+Description=RIT campus tablet HTTPS bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/rit-campus-updater/run-robot-bridge.sh serve --directory %h/.local/share/rit-robot-identity --bind 0.0.0.0
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

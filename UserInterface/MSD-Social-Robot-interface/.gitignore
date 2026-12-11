@@ -1,0 +1,21 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+*.jks
+*.keystore
+captures/
+
+# Robot identity, pairing credentials and local integration fixtures
+.local/
+
+.kotlin/
+**/__pycache__/
+data/generated/
+private-submission/
+*.p12
+*.pem
+*.key
+.env*

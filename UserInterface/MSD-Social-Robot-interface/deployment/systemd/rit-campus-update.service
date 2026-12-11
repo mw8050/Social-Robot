@@ -1,0 +1,8 @@
+[Unit]
+Description=Collect due public RIT campus information
+
+[Service]
+Type=oneshot
+ExecStart=%h/rit-campus-updater/run-campus-updater.sh --output %h/.local/share/rit-campus-data --due
+TimeoutStartSec=45min
+UMask=0077
