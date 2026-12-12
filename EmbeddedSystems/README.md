@@ -13,7 +13,7 @@ Submit motor commands with Enter. During ear or motor calibration, send `+`, `-`
 
 ## Ear servos
 
-The home and forward pulse widths currently in [ears.c](Core/Src/ears.c) were calibrated on the assembled robot. The firmware uses these values at startup and when the Interested expression moves the ears. Recalibrate if you replace or reposition a servo, horn, or linkage.
+The home and forward pulse widths currently in [ears.c](https://github.com/mw8050/Social-Robot/blob/main/EmbeddedSystems/Social_Robot_Firmware_Motor/Core/Src/ears.c) were calibrated on the assembled robot. The firmware uses these values at startup and when the Interested expression moves the ears. Recalibrate if you replace or reposition a servo, horn, or linkage.
 
 | J11 signal pin | Schematic net | STM32 pin | PWM channel |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ The home and forward pulse widths currently in [ears.c](Core/Src/ears.c) were ca
 
 1. Press `c` and use `+`, `-`, and Enter to calibrate all four poses.
 2. Record the four pulse widths printed at the end. Terminal changes take effect immediately and are stored in RAM.
-3. Open [ears.c](Core/Src/ears.c) and update `home_us` and `forward_us` in the `ear_positions` initializer. Use `EAR_SERVO1` for J11 pin 1 and `EAR_SERVO0` for J11 pin 2.
+3. Open [ears.c](https://github.com/mw8050/Social-Robot/blob/main/EmbeddedSystems/Social_Robot_Firmware_Motor/Core/Src/ears.c) and update `home_us` and `forward_us` in the `ear_positions` initializer. Use `EAR_SERVO1` for J11 pin 1 and `EAR_SERVO0` for J11 pin 2.
 4. Rebuild and flash. The updated initializer becomes the calibration loaded at startup.
 
 ## DYNAMIXEL motor menu
@@ -102,11 +102,11 @@ Movement supports the XC430-T240BB and 2XC430-W250. The firmware checks for Posi
 
 | File | Responsibility |
 | --- | --- |
-| [main.c](Core/Src/main.c) | Startup, GPIO, timer setup, and motor regulator enable. |
-| [face_app.c](Core/Src/face_app.c) | Face expressions and timing, including the Interested expression. |
-| [ears.c](Core/Src/ears.c) and [ear_calibration.c](Core/Src/ear_calibration.c) | Ear PWM settings and interactive calibration. |
-| [calibration_usb.c](Core/Src/calibration_usb.c) | USB serial interface and routing between menus. |
-| [motor_task.c](Core/Src/motor_task.c) | Motor terminal commands, slot calibration, diagnostics, and movement checks. |
-| [motor_uart.c](Core/Src/motor_uart.c) and [motor_driver.c](Core/Src/motor_driver.c) | Board UART transport and DYNAMIXEL packet handling. |
+| [main.c](https://github.com/mw8050/Social-Robot/blob/main/EmbeddedSystems/Social_Robot_Firmware_Motor/Core/Src/main.c) | Startup, GPIO, timer setup, and motor regulator enable. |
+| [face_app.c](https://github.com/mw8050/Social-Robot/blob/main/EmbeddedSystems/Social_Robot_Firmware_Motor/Core/Src/face_app.c) | Face expressions and timing, including the Interested expression. |
+| [ears.c](https://github.com/mw8050/Social-Robot/blob/main/EmbeddedSystems/Social_Robot_Firmware_Motor/Core/Src/ears.c) and [ear_calibration.c](Core/Src/ear_calibration.c) | Ear PWM settings and interactive calibration. |
+| [calibration_usb.c](https://github.com/mw8050/Social-Robot/blob/main/EmbeddedSystems/Social_Robot_Firmware_Motor/Core/Src/calibration_usb.c) | USB serial interface and routing between menus. |
+| [motor_task.c](https://github.com/mw8050/Social-Robot/blob/main/EmbeddedSystems/Social_Robot_Firmware_Motor/Core/Src/motor_task.c) | Motor terminal commands, slot calibration, diagnostics, and movement checks. |
+| [motor_uart.c](https://github.com/mw8050/Social-Robot/blob/main/EmbeddedSystems/Social_Robot_Firmware_Motor/Core/Src/motor_uart.c) and [motor_driver.c](https://github.com/mw8050/Social-Robot/blob/main/EmbeddedSystems/Social_Robot_Firmware_Motor/Core/Src/motor_driver.c) | Board UART transport and DYNAMIXEL packet handling. |
 
 See the [ROBOTIS DYNAMIXEL Protocol 2.0 reference](https://emanual.robotis.com/docs/en/dxl/protocol2/) for packet and instruction details.
